@@ -1,1 +1,1 @@
-![Alt](swimlanes.png)
+![Alt](/swimlanes.png)
