@@ -1,1 +1,1 @@
-![Alt](/swimlanes.png)
+![Alt](passport-js/swimlanes.png)
