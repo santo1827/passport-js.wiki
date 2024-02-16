@@ -1,1 +1,0 @@
-![Alt](passport-js/swimlanes.png)
